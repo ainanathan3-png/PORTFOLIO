@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+  <rect width="900" height="620" fill="#dce9d5"/>
+  <circle cx="80" cy="74" r="150" fill="#e8f0df" opacity=".7"/><circle cx="850" cy="610" r="240" fill="#cbdcc3" opacity=".7"/>
+  <rect x="95" y="82" width="710" height="486" rx="13" fill="#f9faf5"/>
+  <rect x="95" y="82" width="155" height="486" rx="13" fill="#f0f3eb"/><path fill="#f0f3eb" d="M235 82h15v486h-15z"/>
+  <circle cx="127" cy="119" r="11" fill="#729577"/><text x="146" y="124" fill="#344b3b" font-family="Arial,sans-serif" font-size="17" font-weight="bold">forma</text>
+  <text x="120" y="183" fill="#8d9c8d" font-family="Arial,sans-serif" font-size="10">WORKSPACE</text>
+  <rect x="112" y="200" width="120" height="28" rx="5" fill="#dce8d7"/><text x="129" y="218" fill="#41614a" font-family="Arial,sans-serif" font-size="10">◉  Overview</text>
+  <text x="129" y="253" fill="#829086" font-family="Arial,sans-serif" font-size="10">□  My projects</text><text x="129" y="286" fill="#829086" font-family="Arial,sans-serif" font-size="10">◇  Notes</text><text x="129" y="319" fill="#829086" font-family="Arial,sans-serif" font-size="10">▤  Calendar</text>
+  <circle cx="127" cy="528" r="11" fill="#bacdb4"/><text x="146" y="532" fill="#64796a" font-family="Arial,sans-serif" font-size="10">My workspace</text>
+  <text x="290" y="135" fill="#8a9b8c" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">YOUR CREATIVE SPACE</text>
+  <text x="290" y="177" fill="#2f4839" font-family="Georgia,serif" font-size="32">Good morning, Alex.</text>
+  <text x="290" y="202" fill="#8b9b8e" font-family="Arial,sans-serif" font-size="12">Let’s make room for good ideas today.</text>
+  <rect x="290" y="238" width="470" height="126" rx="8" fill="#dfeada"/><circle cx="688" cy="300" r="42" fill="#b9d1ad"/><path d="M670 312c18-4 28-23 32-43M681 297c-2-10-8-16-15-19M689 288c9 0 16-4 22-11" fill="none" stroke="#6b9772" stroke-width="3"/>
+  <text x="315" y="274" fill="#66816b" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">A LITTLE REMINDER</text><text x="315" y="308" fill="#34523e" font-family="Georgia,serif" font-size="22">Make space for what matters.</text><text x="315" y="334" fill="#78917c" font-family="Arial,sans-serif" font-size="10">Small steps add up to something wonderful.</text>
+  <text x="290" y="405" fill="#41594a" font-family="Arial,sans-serif" font-size="13" font-weight="bold">Your projects</text>
+  <rect x="290" y="422" width="142" height="103" rx="6" fill="#f1eee4"/><rect x="454" y="422" width="142" height="103" rx="6" fill="#e9eee2"/><rect x="618" y="422" width="142" height="103" rx="6" fill="#f1e7df"/>
+  <circle cx="312" cy="446" r="7" fill="#c3a97b"/><circle cx="476" cy="446" r="7" fill="#91aa83"/><circle cx="640" cy="446" r="7" fill="#c4967b"/>
+  <text x="306" y="480" fill="#56695a" font-family="Arial,sans-serif" font-size="11">Fresh ideas</text><text x="470" y="480" fill="#56695a" font-family="Arial,sans-serif" font-size="11">A new chapter</text><text x="634" y="480" fill="#56695a" font-family="Arial,sans-serif" font-size="11">Little things</text>
+  <path d="M306 497h86m78 0h86m78 0h86" stroke="#cdd7c9" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+  <rect width="900" height="620" fill="#dfe7ef"/>
+  <circle cx="810" cy="90" r="175" fill="#ebf0f6"/><circle cx="85" cy="540" r="175" fill="#cfdce8"/>
+  <rect x="95" y="78" width="710" height="475" rx="14" fill="#fafbfd"/>
+  <rect x="95" y="78" width="145" height="475" rx="14" fill="#eef2f8"/><path d="M225 78h15v475h-15z" fill="#eef2f8"/>
+  <circle cx="125" cy="117" r="10" fill="#7494bc"/><text x="145" y="123" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#41536c">taskflow</text>
+  <text x="120" y="181" font-family="Arial,sans-serif" font-size="10" fill="#9aa9bc" letter-spacing="1">WORKSPACE</text>
+  <rect x="110" y="200" width="115" height="28" rx="6" fill="#dce7f3"/><text x="126" y="218" font-family="Arial,sans-serif" font-size="10" fill="#58799c">◉  Overview</text>
+  <text x="126" y="255" font-family="Arial,sans-serif" font-size="10" fill="#9aa9bc">□  Projects</text><text x="126" y="290" font-family="Arial,sans-serif" font-size="10" fill="#9aa9bc">◇  Tasks</text>
+  <text x="280" y="130" font-family="Arial,sans-serif" font-size="10" fill="#92a2b3" letter-spacing="2">YOUR WORKSPACE</text>
+  <text x="280" y="174" font-family="Georgia,serif" font-size="31" fill="#354a63">Make space for focus.</text>
+  <text x="280" y="201" font-family="Arial,sans-serif" font-size="12" fill="#91a2b3">Projects and priorities, all in one place.</text>
+  <g fill="#f0f4f8"><rect x="280" y="238" width="145" height="105" rx="8"/><rect x="444" y="238" width="145" height="105" rx="8"/><rect x="608" y="238" width="145" height="105" rx="8"/></g>
+  <g fill="#a3bad2"><circle cx="302" cy="261" r="7"/><circle cx="466" cy="261" r="7"/><circle cx="630" cy="261" r="7"/></g>
+  <g font-family="Arial,sans-serif" font-size="11" fill="#657c94"><text x="296" y="295">Plan</text><text x="460" y="295">In progress</text><text x="624" y="295">Complete</text></g>
+  <g stroke="#cbd9e6" stroke-width="4" stroke-linecap="round"><path d="M296 317h90"/><path d="M460 317h90"/><path d="M624 317h90"/></g>
+  <text x="280" y="390" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#546b83">Next steps</text>
+  <rect x="280" y="408" width="473" height="40" rx="6" fill="#f1f5f9"/><rect x="280" y="457" width="473" height="40" rx="6" fill="#f1f5f9"/>
+  <g fill="none" stroke="#a9bed1" stroke-width="2"><circle cx="302" cy="428" r="7"/><circle cx="302" cy="477" r="7"/></g>
+  <g font-family="Arial,sans-serif" font-size="11" fill="#8095a9"><text x="322" y="432">Start with what matters most</text><text x="322" y="481">Keep the momentum going</text></g>
+</svg>

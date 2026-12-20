@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+  <rect width="900" height="620" fill="#e9e3d6"/>
+  <circle cx="855" cy="50" r="160" fill="#f3ede0"/><circle cx="45" cy="585" r="180" fill="#ded6c6"/>
+  <rect x="95" y="72" width="710" height="490" rx="5" fill="#f9f8f2"/>
+  <text x="130" y="119" fill="#3c4a3e" font-family="Georgia,serif" font-size="23">fieldnotes<tspan fill="#819274">.</tspan></text>
+  <text x="600" y="113" fill="#7a877a" font-family="Arial,sans-serif" font-size="9">JOURNAL       ABOUT       EXPLORE</text>
+  <path d="M130 139h640" stroke="#e0e4da"/>
+  <text x="130" y="190" fill="#849483" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">A JOURNAL FOR SLOWER DAYS</text>
+  <text x="130" y="242" fill="#34463a" font-family="Georgia,serif" font-size="42">A little more</text><text x="130" y="290" fill="#6a876d" font-family="Georgia,serif" font-size="42" font-style="italic">room to breathe.</text>
+  <text x="130" y="328" fill="#8a978c" font-family="Arial,sans-serif" font-size="11">Stories, spaces, and small moments</text><text x="130" y="347" fill="#8a978c" font-family="Arial,sans-serif" font-size="11">worth paying attention to.</text>
+  <rect x="130" y="376" width="126" height="34" rx="17" fill="#526f58"/><text x="152" y="397" fill="#fff" font-family="Arial,sans-serif" font-size="10">EXPLORE STORIES ↗</text>
+  <rect x="492" y="168" width="260" height="285" fill="#d5ddc9"/>
+  <circle cx="622" cy="275" r="75" fill="#ecedda"/><path d="M492 374c58-41 95-38 141-13s80 24 119-10v102H492Z" fill="#a2b99a"/><path d="M492 408c55-24 110-24 157-2s72 14 103 3v44H492Z" fill="#809e80"/>
+  <path d="M570 385c14-38 24-80 20-135m3 62c-13-5-25-18-33-33m32 12c12-8 22-22 27-37m-30 90c-14-4-25-13-32-26m36 6c13-6 22-16 28-28" fill="none" stroke="#637f65" stroke-width="3"/>
+  <text x="492" y="478" fill="#8a978c" font-family="Arial,sans-serif" font-size="9" letter-spacing="1">ON FINDING BEAUTY IN THE EVERYDAY</text>
+  <path d="M130 495h640" stroke="#e0e4da"/><text x="130" y="523" fill="#a1aa9f" font-family="Arial,sans-serif" font-size="9" letter-spacing="1">NOTES ON LIVING WELL</text><text x="699" y="523" fill="#a1aa9f" font-family="Arial,sans-serif" font-size="9">ISSUE 01</text>
+</svg>
