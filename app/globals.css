@@ -1,22 +1,78 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-ink: #1d2925;
-  --color-muted: #68746d;
-  --color-paper: #fafaf6;
-  --color-forest: #315b46;
-  --color-lime: #d7e8a4;
-  --font-sans: var(--font-dm-sans);
-  --font-display: var(--font-fraunces);
+  --color-bg: #0a0d14;
+  --color-surface: #10141d;
+  --color-raised: #161b26;
+  --color-line: #1e2430;
+  --color-line-strong: #2a3242;
+  --color-field: #5a6478;
+  --color-ink: #e8ecf3;
+  --color-muted: #8b95a7;
+  /* Decorative only: below 4.5:1 for small text. */
+  --color-faint: #6b7588;
+  --color-accent: #4f8cff;
+  --color-accent-hover: #6b9fff;
+  --color-success: #3dd68c;
+  --color-danger: #ff6b6b;
+  --font-sans: var(--font-geist);
+  --font-mono: var(--font-geist-mono);
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { background: var(--color-paper); color: var(--color-ink); }
-::selection { background: #d7e8a4; color: #1d2925; }
-:focus-visible { outline: 3px solid #47795c; outline-offset: 4px; }
+html { scroll-behavior: smooth; color-scheme: dark; }
+body { background: var(--color-bg); color: var(--color-ink); }
+::selection { background: rgb(79 140 255 / 0.35); color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
+
+/* Entrance animations. Normal styles are the end state, so content is never
+   hidden when animations don't run (no JS, reduced motion, unsupported browser). */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(24px); }
+}
+
+.rise-in {
+  animation: rise 0.6s ease-out backwards;
+  animation-delay: calc(var(--rise-delay, 0) * 1s);
+}
+
+@supports (animation-timeline: view()) {
+  .rise-on-scroll {
+    animation: rise linear both;
+    animation-timeline: view();
+    /* Later items in a row start slightly further into the entry range. */
+    animation-range: entry calc(var(--rise-delay, 0) * 80%) entry calc(40% + var(--rise-delay, 0) * 80%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise-in, .rise-on-scroll { animation: none; }
+}
+
+/* Faint line grid that fades out from the top centre. */
+.grid-bg {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black 30%, transparent 75%);
+}
+
+/* Cursor-following glow; --x/--y are set by SpotlightCard. Without JS it simply never shows. */
+.spotlight { position: relative; isolation: isolate; }
+.spotlight::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: radial-gradient(420px circle at var(--x, 50%) var(--y, 50%), rgb(79 140 255 / 0.1), transparent 45%);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.spotlight:hover::before { opacity: 1; }

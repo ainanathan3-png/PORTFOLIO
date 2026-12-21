@@ -11,12 +11,12 @@ type ButtonProps = {
 
 export default function Button({ href, children, variant = "primary", arrow = false, className = "" }: ButtonProps) {
   const styles = variant === "primary"
-    ? "border-forest bg-forest text-white hover:bg-[#244b38]"
-    : "border-[#cfd8ce] bg-transparent text-ink hover:border-forest hover:bg-white";
+    ? "border-accent bg-accent text-bg hover:border-accent-hover hover:bg-accent-hover"
+    : "border-line-strong bg-surface text-ink hover:border-field hover:bg-raised";
 
   return (
-    <Link href={href} className={`inline-flex min-h-12 items-center justify-center gap-3 rounded-full border px-6 text-sm font-semibold transition-colors ${styles} ${className}`}>
-      {children}{arrow && <ArrowRight size={16} aria-hidden="true" />}
+    <Link href={href} className={`group inline-flex h-11 items-center justify-center gap-2 rounded-lg border px-5 text-sm font-medium transition-colors ${styles} ${className}`}>
+      {children}{arrow && <ArrowRight size={16} aria-hidden="true" className="transition-transform group-hover:translate-x-0.5" />}
     </Link>
   );
 }

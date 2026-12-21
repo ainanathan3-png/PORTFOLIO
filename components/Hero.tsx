@@ -1,43 +1,61 @@
-import Image from "next/image";
-import { ArrowDownRight, Github, Sparkles } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Github } from "lucide-react";
+import BrowserFrame from "@/components/BrowserFrame";
 import Button from "@/components/Button";
-import Section from "@/components/Section";
-import { site } from "@/lib/site-data";
+import Reveal from "@/components/Reveal";
+import RotatingWord from "@/components/RotatingWord";
+import { projects, site } from "@/lib/site-data";
+
+const building = ["goal trackers", "task managers", "local-first apps", "useful web tools"];
 
 export default function Hero() {
+  const latest = projects.find((project) => project.featured);
+
   return (
-    <Section className="overflow-hidden bg-[#101c2e] pb-16 pt-16 text-white sm:pb-24 sm:pt-24 lg:pb-28 lg:pt-28">
-      <div className="grid items-center gap-14 lg:grid-cols-[1.05fr_.95fr] lg:gap-20">
-        <div>
-          <div className="mb-7 inline-flex items-center gap-2.5 rounded-full border border-[#344860] bg-[#192a40] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.14em] text-[#c5d8ed]">
-            <span className="h-2 w-2 rounded-full bg-[#7bbcff]" /> Welcome to my portfolio
-          </div>
-          <p className="mb-3 text-base font-medium text-[#bdcde0]">Hello, I&apos;m</p>
-          <h1 className="max-w-[680px] font-display text-[clamp(3.35rem,6.8vw,6.1rem)] leading-[1.02] tracking-[-0.055em]">
-            Nathan <span className="italic text-[#91c5ff]">Aina.</span>
-          </h1>
-          <p className="mt-5 text-lg font-semibold text-[#a9cdf5]">{site.role}</p>
-          <p className="mt-5 max-w-[470px] text-[16px] leading-[1.85] text-[#bdcde0]">I build useful web experiences, from goal trackers to task management tools. I enjoy turning ideas into approachable, practical products.</p>
-          <div className="mt-9 flex flex-wrap gap-3">
-            <Button href="/projects" arrow className="!border-[#86baff] !bg-[#86baff] !text-[#102039] hover:!bg-white">View Projects</Button>
-            <Button href="/contact" variant="secondary" className="!border-[#74869d] !text-white hover:!bg-[#253b55]">Contact Me</Button>
-          </div>
-          <a href={site.github} target="_blank" rel="noopener noreferrer" className="mt-9 inline-flex items-center gap-2 text-sm font-medium text-[#c4d5e8] hover:text-white"><Github size={18} aria-hidden="true" /> Find me on GitHub <span className="sr-only">(opens in a new tab)</span></a>
-        </div>
-        <div className="relative mx-auto w-full max-w-[480px]">
-          <div className="absolute -left-5 top-9 hidden text-[#a2b795] sm:block"><Sparkles size={25} strokeWidth={1.2} aria-hidden="true" /></div>
-          <div className="relative overflow-hidden rounded-t-[220px] rounded-b-[18px] bg-[#dfe8d8] p-3 sm:p-4">
-            <div className="relative aspect-[4/4.55] overflow-hidden rounded-t-[210px] rounded-b-[10px] bg-[#c5d5ba]">
-              <Image src="/profile.svg" alt="Illustrated profile placeholder; replace with your portrait" fill priority sizes="(max-width: 1024px) 90vw, 480px" className="object-cover" />
+    <section className="relative overflow-hidden px-6 sm:px-8">
+      <div aria-hidden="true" className="grid-bg absolute inset-0" />
+      <div aria-hidden="true" className="pointer-events-none absolute -top-64 left-1/2 h-[520px] w-[1000px] -translate-x-1/2 rounded-full bg-accent/20 blur-[130px]" />
+      <div className="relative mx-auto max-w-[1200px] pt-20 sm:pt-28">
+        <div className="mx-auto max-w-3xl text-center">
+          {latest && (
+            <Reveal immediate>
+              <Link href={latest.liveUrl ?? "/projects"} {...(latest.liveUrl ? { target: "_blank", rel: "noopener noreferrer" } : {})} className="group inline-flex items-center gap-2.5 rounded-full border border-line-strong bg-surface/70 py-1.5 pl-3 pr-3.5 text-xs text-muted backdrop-blur transition-colors hover:border-field hover:text-ink">
+                <span className="h-1.5 w-1.5 rounded-full bg-success shadow-[0_0_8px_var(--color-success)]" />
+                <span className="font-mono">Latest project</span>
+                <span className="h-3 w-px bg-line-strong" />
+                <span className="text-ink">{latest.title}</span>
+                <ArrowRight size={13} aria-hidden="true" className="transition-transform group-hover:translate-x-0.5" />
+                {latest.liveUrl && <span className="sr-only">(opens in a new tab)</span>}
+              </Link>
+            </Reveal>
+          )}
+          <Reveal immediate delay={0.1}>
+            <h1 className="mt-8 bg-linear-to-b from-ink to-ink/60 bg-clip-text text-[clamp(3.25rem,9vw,6.5rem)] font-semibold leading-[0.95] tracking-[-0.05em] text-transparent">
+              {site.name}
+            </h1>
+          </Reveal>
+          <Reveal immediate delay={0.2}>
+            <p className="mt-7 text-xl text-muted sm:text-2xl">{site.role}. I build <RotatingWord words={building} />.</p>
+            <p className="mx-auto mt-4 max-w-xl text-base leading-7 text-muted">I enjoy turning ideas into approachable, practical products.</p>
+          </Reveal>
+          <Reveal immediate delay={0.3}>
+            <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
+              <Button href="/projects" arrow>View projects</Button>
+              <Button href="/contact" variant="secondary">Get in touch</Button>
+              <a href={site.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)" className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-line-strong bg-surface text-muted transition-colors hover:border-field hover:text-ink"><Github size={18} aria-hidden="true" /></a>
             </div>
-          </div>
-          <div className="absolute -bottom-5 -left-2 flex items-center gap-3 rounded-xl border border-white bg-white px-4 py-3 shadow-[0_12px_40px_rgba(47,76,53,0.12)] sm:-left-10">
-            <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#eff5e7] text-forest"><Sparkles size={18} aria-hidden="true" /></span>
-            <span className="text-ink"><span className="block text-xs font-bold">A little about me</span><span className="mt-1 block text-[11px] text-muted">Curious about building useful things.</span></span>
-          </div>
-          <span className="absolute -bottom-8 right-1 flex items-center gap-1 text-[10px] font-bold uppercase tracking-[0.15em] text-[#89978b]">Scroll to explore <ArrowDownRight size={14} aria-hidden="true" /></span>
+          </Reveal>
         </div>
+        {latest && (
+          <Reveal immediate delay={0.45} className="relative mt-16 sm:mt-20">
+            <div aria-hidden="true" className="pointer-events-none absolute inset-x-[10%] top-10 h-2/3 rounded-full bg-accent/25 blur-[90px]" />
+            <div className="relative max-h-[300px] overflow-hidden sm:max-h-[520px]">
+              <BrowserFrame src={latest.image} alt={latest.imageAlt} url={latest.liveUrl?.replace("https://", "")} sizes="(max-width: 1200px) 100vw, 1150px" priority className="shadow-[0_30px_80px_-20px_rgb(0_0_0/0.7)]" />
+              <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-40 bg-linear-to-t from-bg to-transparent" />
+            </div>
+          </Reveal>
+        )}
       </div>
-    </Section>
+    </section>
   );
 }
